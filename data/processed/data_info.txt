@@ -1,0 +1,8 @@
+X_train_shape: (736, 15)
+X_test_shape: (184, 15)
+X_train_processed_shape: (736, 30)
+X_test_processed_shape: (184, 30)
+y_train_shape: (736,)
+y_test_shape: (184,)
+feature_count: 30
+feature_names: ['id', 'age', 'trestbps', 'chol', 'thalch', 'oldpeak', 'ca', 'sex_Female', 'sex_Male', 'dataset_Cleveland', 'dataset_Hungary', 'dataset_Switzerland', 'dataset_VA Long Beach', 'cp_asymptomatic', 'cp_atypical angina', 'cp_non-anginal', 'cp_typical angina', 'fbs_False', 'fbs_True', 'restecg_lv hypertrophy', 'restecg_normal', 'restecg_st-t abnormality', 'exang_False', 'exang_True', 'slope_downsloping', 'slope_flat', 'slope_upsloping', 'thal_fixed defect', 'thal_normal', 'thal_reversable defect']

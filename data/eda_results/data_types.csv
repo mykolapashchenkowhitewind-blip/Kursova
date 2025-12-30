@@ -1,0 +1,17 @@
+,Data Type
+id,int64
+age,int64
+sex,object
+dataset,object
+cp,object
+trestbps,float64
+chol,float64
+fbs,object
+restecg,object
+thalch,float64
+exang,object
+oldpeak,float64
+slope,object
+ca,float64
+thal,object
+num,int64

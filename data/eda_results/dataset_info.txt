@@ -1,0 +1,10 @@
+Dataset Shape: (920, 16)
+Number of Features: 15
+Number of Samples: 920
+Target Variable: num
+Class Distribution:
+  - Class 0: 411 samples (44.67%)
+  - Class 1: 265 samples (28.80%)
+  - Class 2: 109 samples (11.85%)
+  - Class 3: 107 samples (11.63%)
+  - Class 4: 28 samples (3.04%)

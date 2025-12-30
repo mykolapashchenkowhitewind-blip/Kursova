@@ -1,0 +1,9 @@
+is_binary_classification: False
+best_model: Random Forest
+best_model_accuracy: 0.657608695652174
+best_model_precision: 0.6036689457472483
+best_model_recall: 0.657608695652174
+best_model_f1: 0.6273340324440742
+best_model_roc_auc: 0.8921127473549759
+feature_count: 30
+models_trained: ['Logistic Regression', 'Random Forest', 'Support Vector Machine', 'K-Nearest Neighbors']

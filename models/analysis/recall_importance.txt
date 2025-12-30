@@ -1,0 +1,19 @@
+Importance of Recall in Heart Disease Diagnosis
+==============================================
+
+In medical diagnostic applications like heart disease prediction, Recall (Sensitivity) is a critical metric.
+
+Why Recall is Important:
+1. Recall measures the ability of a model to find all positive cases (patients with heart disease).
+2. A high recall means a model identifies most patients who actually have the disease.
+3. False Negatives in this context represent patients with heart disease who are incorrectly classified as healthy.
+
+Consequences of False Negatives (missed diagnoses):
+1. Potentially life-threatening as patients may not receive necessary treatment.
+2. Delayed medical intervention can lead to disease progression and worse outcomes.
+3. In heart disease, missed diagnoses can lead to heart attacks, stroke, or death.
+
+Balance Considerations:
+While minimizing False Negatives is crucial, a balance must be maintained to avoid excessive False Positives,
+which can lead to unnecessary treatments and anxiety. This is why F1-Score and AUC-ROC are also important
+complementary metrics that should be considered alongside Recall.
